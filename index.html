@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cosmetics | Belleza y Maquillaje</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+
+        <div class="logo">
+    <img src="logo-cosmetics.png" alt="COSMETICS">
+</div>
+
+      <nav>
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Maquillaje</a></li>
+        <li><a href="#skincare">Skincare</a></li>
+        <li><a href="#ofertas">Ofertas</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+
+        <li>
+            <button
+                class="boton-carrito"
+                onclick="mostrarCarrito()">
+                🛒 Carrito
+                <span id="cantidad-carrito">0</span>
+            </button>
+        </li>
+    </ul>
+</nav>
+
+    </header>
+
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="hero" id="inicio">
+
+        <div class="hero-contenido">
+
+            <h1>Cosmetics</h1>
+
+            <h2>Tu belleza, tu estilo</h2>
+
+            <p>
+                Descubre productos de maquillaje y cuidado de la piel
+                para complementar tu rutina de belleza y expresar
+                tu estilo.
+            </p>
+
+            <a href="#productos" class="boton">
+                Ver productos
+            </a>
+
+        </div>
+
+    </section>
+
+<!-- SECCIÓN DE PRODUCTOS -->
+<section class="productos" id="productos">
+
+    <div class="titulo-seccion">
+        <h2>Nuestros productos</h2>
+        <p>Descubre nuestros favoritos de belleza.</p>
+    </div>
+
+    <div class="contenedor-productos">
+
+        <!-- Producto 1 -->
+<div class="producto">
+
+    <div class="producto-imagen">
+        <img src="imagenes/rubor.png" alt="Rubor Rare Beauty">
+    </div>
+
+    <h3>Soft Pinch Liquid Blush - Rare Beauty</h3>
+
+    <p>
+        Rubor líquido de larga duración para un acabado natural.
+    </p>
+
+    <span class="precio">L 650.00</span>
+
+    <button onclick="agregarAlCarrito('Soft Pinch Liquid Blush - Rare Beauty', 650)">
+    Agregar al carrito
+</button>
+
+</div>
+
+
+       <!-- Producto 2 -->
+<div class="producto">
+
+    <div class="producto-imagen">
+        <img src="imagenes/gloss.png" alt="Gloss Rare Beauty">
+    </div>
+
+    <h3>Gloss Rare Beauty</h3>
+
+    <p>
+        Brillo labial con acabado luminoso e hidratante.
+    </p>
+
+    <span class="precio">L 350.00</span>
+
+   <button onclick="agregarAlCarrito('Gloss Rare Beauty', 350)">
+    Agregar al carrito
+</button>
+
+</div>
+
+       <!-- Producto 3 -->
+<div class="producto">
+
+    <div class="producto-imagen">
+        <img src="imagenes/sombras.png" alt="Paleta de sombras Makeup By Mario">
+    </div>
+
+    <h3>Paleta de Sombras Makeup By Mario</h3>
+
+    <p>
+        Paleta de sombras con tonos versátiles para crear diferentes looks.
+    </p>
+
+    <span class="precio">L 550.00</span>
+
+    <button onclick="agregarAlCarrito('Paleta de Sombras Makeup By Mario', 550)">
+    Agregar al carrito
+</button>
+</div>
+
+       <!-- Producto 4 -->
+<div class="producto">
+
+    <div class="producto-imagen">
+        <img src="imagenes/iluminador.png" alt="iluminador Rare Beauty">
+    </div>
+
+    <h3>Iluminador Rare Beauty</h3>
+
+    <p>
+        Iluminador para darle un toque radiante y luminoso al rostro.
+    </p>
+
+    <span class="precio">L 450.00</span>
+
+   <button onclick="agregarAlCarrito('Iluminador Rare Beauty', 450)">
+    Agregar al carrito
+</button>
+</div>
+
+    </div>
+
+</section>
+
+    <!-- PIE DE PÁGINA -->
+     <!-- SEGUNDA CATEGORÍA: MAQUILLAJE -->
+<section class="productos" id="maquillaje-extra">
+
+    <div class="titulo-seccion">
+        <h2>Más favoritos de maquillaje</h2>
+        <p>Descubre productos de tus marcas favoritas.</p>
+    </div>
+
+    <div class="contenedor-productos">
+
+        <!-- Corrector NARS -->
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/corrector.jpeg" alt="Corrector NARS">
+            </div>
+            <h3>Radiant Creamy Concealer - NARS</h3>
+            <p>Corrector de cobertura natural para unificar el tono de la piel.</p>
+            <span class="precio">L 780.00</span>
+            <button onclick="agregarAlCarrito('Corrector NARS', 780)">Agregar al carrito</button>
+        </div>
+
+        <!-- Bálsamo Dior -->
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/balsamo.jpeg" alt="Bálsamo Dior">
+            </div>
+            <h3>Lip Glow - Dior</h3>
+            <p>Bálsamo labial que aporta hidratación y un toque de color.</p>
+            <span class="precio">L 650.00</span>
+            <button onclick="agregarAlCarrito('Bálsamo Dior', 650)">Agregar al carrito</button>
+        </div>
+
+        <!-- Polvo Charlotte Tilbury -->
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/polvo.jpeg" alt="Polvo Charlotte Tilbury">
+            </div>
+            <h3>Airbrush Flawless Powder - Charlotte Tilbury</h3>
+            <p>Polvo compacto para un acabado suave y uniforme.</p>
+            <span class="precio">L 750.00</span>
+            <button onclick="agregarAlCarrito('Polvo Charlotte Tilbury', 750)">Agregar al carrito</button>
+        </div>
+
+        <!-- Base Fenty Beauty -->
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/base.jpeg" alt="Base Fenty Beauty">
+            </div>
+            <h3>Pro Filt'r Foundation - Fenty Beauty</h3>
+            <p>Base de maquillaje para conseguir un acabado uniforme.</p>
+            <span class="precio">L 850.00</span>
+            <button onclick="agregarAlCarrito('Base Fenty Beauty', 850)">Agregar al carrito</button>
+        </div>
+
+        <!-- Máscara Maybelline -->
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/mascara.jpeg" alt="Máscara Maybelline">
+            </div>
+            <h3>Lash Sensational - Maybelline</h3>
+            <p>Máscara de pestañas para dar volumen y definición.</p>
+            <span class="precio">L 280.00</span>
+            <button onclick="agregarAlCarrito('Máscara Maybelline', 280)">Agregar al carrito</button>
+        </div>
+
+        <!-- Delineador NYX -->
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/delineador.jpeg" alt="Delineador NYX">
+            </div>
+            <h3>Lip Liner - NYX</h3>
+            <p>Delineador para definir y dar forma a los labios.</p>
+            <span class="precio">L 220.00</span>
+            <button onclick="agregarAlCarrito('Delineador NYX', 220)">Agregar al carrito</button>
+        </div>
+
+        <!-- Bronceador Benefit -->
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/bronceador.jpeg" alt="Bronceador Benefit">
+            </div>
+            <h3>Hoola Bronzer - Benefit</h3>
+            <p>Bronceador compacto para aportar calidez al rostro.</p>
+            <span class="precio">L 550.00</span>
+            <button onclick="agregarAlCarrito('Bronceador Benefit', 550)">Agregar al carrito</button>
+        </div>
+
+        <!-- Primer e.l.f. -->
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/primer.jpeg" alt="Primer e.l.f.">
+            </div>
+            <h3>Power Grip Primer - e.l.f.</h3>
+            <p>Prebase facial para preparar la piel antes del maquillaje.</p>
+            <span class="precio">L 350.00</span>
+            <button onclick="agregarAlCarrito('Primer e.l.f.', 350)">Agregar al carrito</button>
+        </div>
+
+    </div>
+
+</section>
+    
+<!-- CATEGORÍA SKINCARE: CUIDADO DE LA PIEL -->
+<section class="productos" id="skincare">
+
+    <div class="titulo-seccion">
+        <h2>Skincare | Cuidado de la piel</h2>
+        <p>Productos para complementar tu rutina de cuidado facial.</p>
+    </div>
+
+    <div class="contenedor-productos">
+
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/limpiador-facial.png" alt="Limpiador facial">
+            </div>
+            <h3>Limpiador facial</h3>
+            <p>Ayuda a retirar impurezas y residuos de la piel.</p>
+            <span class="precio">L 350.00</span>
+            <button onclick="agregarAlCarrito('Limpiador facial', 350)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/centella.jpeg" alt="Sérum de centella">
+            </div>
+            <h3>Sérum de centella</h3>
+            <p>Un producto facial para complementar la rutina de cuidado de la piel.</p>
+            <span class="precio">L 480.00</span>
+            <button onclick="agregarAlCarrito('Sérum de centella', 480)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/crema-hidratante.png" alt="Crema hidratante">
+            </div>
+            <h3>Crema hidratante</h3>
+            <p>Ayuda a mantener la piel hidratada y suave.</p>
+            <span class="precio">L 420.00</span>
+            <button onclick="agregarAlCarrito('Crema hidratante', 420)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <div class="producto-imagen">
+       <img src="imagenes/protector-solar.png" alt="Protector solar">
+            </div>
+            <h3>Protector solar SPF 50</h3>
+            <p>Producto para proteger la piel de la exposición solar.</p>
+            <span class="precio">L 450.00</span>
+            <button onclick="agregarAlCarrito('Protector solar SPF 50', 450)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/protector.jpeg" alt="Protector para el cuidado de la piel">
+            </div>
+            <h3>Protector facial</h3>
+            <p>Producto de cuidado para complementar la rutina de skincare.</p>
+            <span class="precio">L 450.00</span>
+            <button onclick="agregarAlCarrito('Protector facial', 450)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/essence.jpeg" alt="Esencia facial">
+            </div>
+            <h3>Esencia facial</h3>
+            <p>Producto ligero para incorporar en la rutina diaria de skincare.</p>
+            <span class="precio">L 450.00</span>
+            <button onclick="agregarAlCarrito('Esencia facial', 450)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/toner.jpeg" alt="Tónico facial">
+            </div>
+            <h3>Tónico facial</h3>
+            <p>Complemento para la rutina de limpieza y cuidado facial.</p>
+            <span class="precio">L 380.00</span>
+            <button onclick="agregarAlCarrito('Tónico facial', 380)">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <div class="producto-imagen">
+                <img src="imagenes/lipmask.jpeg" alt="Mascarilla para labios">
+            </div>
+            <h3>Mascarilla para labios</h3>
+            <p>Un producto de cuidado para mantener los labios suaves.</p>
+            <span class="precio">L 350.00</span>
+            <button onclick="agregarAlCarrito('Mascarilla para labios', 350)">Agregar al carrito</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- SECCIÓN DE OFERTAS -->
+<section class="ofertas" id="ofertas">
+
+    <div class="titulo-seccion">
+        <h2>Ofertas especiales</h2>
+        <p>Encuentra tus productos favoritos a precios increíbles.</p>
+    </div>
+
+    <div class="contenedor-ofertas">
+
+        <!-- Oferta 1 -->
+        <div class="oferta">
+
+            <div class="oferta-imagen">
+                <img src="imagenes/rubor.png" alt="Rubor Rare Beauty">
+            </div>
+
+            <div class="oferta-contenido">
+                <span class="etiqueta">20% DE DESCUENTO</span>
+
+                <h3>Soft Pinch Liquid Blush</h3>
+
+                <p>
+                    Dale color y vida a tu rostro con este
+                    rubor líquido de Rare Beauty.
+                </p>
+
+                <div class="precios">
+                    <span class="precio-anterior">L 650.00</span>
+                    <span class="precio-oferta">L 520.00</span>
+                </div>
+
+                <button onclick="agregarAlCarrito('Soft Pinch Liquid Blush - Rare Beauty', 520)">
+    Comprar ahora
+</button>
+            </div>
+
+        </div>
+
+
+        <!-- Oferta 2 -->
+        <div class="oferta">
+
+            <div class="oferta-imagen">
+                <img src="imagenes/gloss.png" alt="Gloss Rare Beauty">
+            </div>
+
+            <div class="oferta-contenido">
+                <span class="etiqueta">15% DE DESCUENTO</span>
+
+                <h3>Gloss Rare Beauty</h3>
+
+                <p>
+                    Consigue unos labios luminosos e hidratados
+                    con nuestro gloss favorito.
+                </p>
+
+                <div class="precios">
+                    <span class="precio-anterior">L 350.00</span>
+                    <span class="precio-oferta">L 297.50</span>
+                </div>
+
+               <button onclick="agregarAlCarrito('Gloss Rare Beauty', 297.50)">
+    Comprar ahora
+</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SECCIÓN NOSOTROS -->
+<section class="nosotros" id="nosotros">
+
+    <div class="nosotros-contenido">
+
+        <div class="nosotros-texto">
+
+            <h2>Sobre nosotros</h2>
+
+            <p>
+                En <strong>COSMETICS</strong> nos apasiona la belleza
+                y el cuidado personal. Somos una tienda dedicada a
+                ofrecer productos de maquillaje de reconocidas marcas,
+                seleccionados para ayudarte a expresar tu estilo y
+                resaltar tu belleza.
+            </p>
+
+            <p>
+                Nuestro objetivo es brindar una experiencia de compra
+                agradable, ofreciendo productos de calidad, atención
+                personalizada y opciones para diferentes estilos.
+            </p>
+
+        </div>
+
+
+        <div class="nosotros-tarjetas">
+
+            <div class="info-nosotros">
+                <h3> Nuestra misión</h3>
+
+                <p>
+                    Ofrecer productos de belleza de calidad y brindar
+                    una experiencia de compra agradable y confiable
+                    para nuestros clientes.
+                </p>
+            </div>
+
+
+            <div class="info-nosotros">
+                <h3> Nuestra visión</h3>
+
+                <p>
+                    Ser una tienda de cosméticos reconocida por su
+                    variedad de productos, calidad y excelente
+                    atención al cliente.
+                </p>
+            </div>
+
+
+            <div class="info-nosotros">
+                <h3> Nuestros valores</h3>
+
+                <p>
+                    Calidad, responsabilidad, confianza, respeto,
+                    innovación y compromiso con nuestros clientes.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- SECCIÓN CONTACTO -->
+<section class="contacto" id="contacto">
+
+    <div class="titulo-seccion">
+        <h2>Contáctanos</h2>
+        <p>Estamos para ayudarte. Comunícate con nosotros.</p>
+    </div>
+
+    <div class="contacto-contenido">
+
+        <!-- Información de contacto -->
+        <div class="informacion-contacto">
+
+            <h3>Información de contacto</h3>
+
+            <p>📱 <strong>Teléfono:</strong> 9730-6339</p>
+
+            <p>📧 <strong>Correo:</strong> cosmetics@gmail.com</p>
+
+            <p>📍 <strong>Ubicación:</strong> Honduras</p>
+
+            <p>
+                💗 Nuestro equipo está listo para atender tus
+                consultas y ayudarte a encontrar tus productos
+                favoritos.
+            </p>
+
+        </div>
+
+
+        <!-- Formulario -->
+        <div class="formulario-contacto">
+
+            <h3>Envíanos un mensaje</h3>
+
+            <form>
+
+                <input
+                    type="text"
+                    placeholder="Nombre completo"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Correo electrónico"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    placeholder="Número de teléfono"
+                    required
+                >
+
+                <textarea
+                    placeholder="Escribe tu mensaje"
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PIE DE PÁGINA -->
+<footer>
+
+<!-- CARRITO DE COMPRAS -->
+<div class="carrito" id="carrito">
+
+    <div class="carrito-contenido">
+
+        <div class="carrito-encabezado">
+
+            <h2>🛒 Mi carrito</h2>
+
+            <button onclick="mostrarCarrito()" class="cerrar-carrito">
+                ×
+            </button>
+
+        </div>
+
+
+        <div id="lista-carrito">
+
+            <p class="carrito-vacio">
+                Tu carrito está vacío.
+            </p>
+
+        </div>
+
+
+        <div class="carrito-total">
+
+            <strong>Total:</strong>
+
+            <span id="total-carrito">
+                L 0.00
+            </span>
+
+        </div>
+
+
+        <div class="carrito-botones">
+
+            <button
+                onclick="vaciarCarrito()"
+                class="vaciar-carrito">
+                Vaciar carrito
+            </button>
+
+            <button
+    class="comprar-carrito"
+    onclick="finalizarCompra()">
+    Comprar
+</button>
+
+        </div>
+
+    </div>
+
+</div>
+    <!-- PIE DE PÁGINA -->
+<footer>
+
+    <p>
+        © 2026 Cosmetics | Todos los derechos reservados
+    </p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+
+</html>
